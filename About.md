@@ -6,5 +6,3 @@
 In the summer of 2016 LearnChess 1.0 was not working. The design was a disaster, it was not mobile friendly, and had a few other flaws. Needless to say, LearnChess 2.0 was needed _**bad**_. So, here you are witnessing LearnChess 2.0. We hope you enjoy the new LearnChess, and get better at chess from it.
 
 
-[Github](https://github.com/seanysean/learnchess) <br>
-Last updated: August 14, 2017.  
