@@ -1,8 +1,9 @@
 **[Do not edit this line]** About LearnChess. Edit this page (https://learnchess.neocities.org/about.html) here!<br>
 **[Edit below this line]**
 
-[LearnChess](https://learnchess.neocities.org/) was created by [Sean B](https://learnchess.neocities.org/thanks.html) in 2015. Since then, [three other people](https://learnchess.neocities.org/thanks.html) joined the project, although one did eventually leave the chess.com site, and so no longer actively contributes to LearnChess.
 # History
-In the summer of 2016 LearnChess 1.0 was not working. The design was a disaster, it was not mobile friendly, and had a few other flaws. Needless to say, LearnChess 2.0 was needed _**bad**_. So, here you are witnessing LearnChess 2.0. We hope you enjoy the new LearnChess, and get better at chess from it.
+  [LearnChess](https://learnchess.neocities.org/) was created by [Sean B (chesswithsean)](https://chesswithsean.neocities.org) in 2015. Since then, [four other people](https://learnchess.neocities.org/thanks.html) joined the project, although one did eventually leave the chess.com LearnChess group, and so no longer actively contributes to LearnChess.
+  In the summer of 2016 LearnChess 1.0 was not working. The design was a disaster. The site was not mobile friendly and had a few other flaws. And so, the next design of LearnChess was made, [and it still being adjusted](https://github.com/seanysean/learnchess/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Acss%20).
 
-
+# How stuff is contributed.
+  First a contributor creates some sort of chess related content (puzzles for example) using chess.com (sometimes lichess though), and posts it so that [Chesswithsean](https://learnchess.neocities.org/profile/chesswithsean) can code it onto learnchess. Currently it's all added manually, meaning that not a lot of content can be added at once.
