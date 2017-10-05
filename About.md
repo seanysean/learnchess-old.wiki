@@ -7,3 +7,7 @@
 
 # How stuff is contributed.
   First a contributor creates some sort of chess related content (puzzles for example) using chess.com (sometimes lichess though), and posts it so that [Chesswithsean](https://learnchess.neocities.org/profile/chesswithsean) can code it onto learnchess. Currently it's all added manually, meaning that not a lot of content can be added at once.
+
+# Various tools LearnChess uses.
+  LearnChess uses [Disqus](https://disqus.com/) for [comments](https://learnchess.neocities.org/puzzles/46.html).
+   In the near future, it is likely that [chess.js](https://github.com/jhlywa/chess.js) and [chessboard.js](https://github.com/oakmac/chessboardjs) will be used for the LearnChess analysis board.
