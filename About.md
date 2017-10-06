@@ -10,4 +10,4 @@
 
 # Various tools LearnChess uses
   LearnChess uses [Disqus](https://disqus.com/) for [comments](https://learnchess.neocities.org/puzzles/46.html).
-   In the near future, it is likely that [chess.js](https://github.com/jhlywa/chess.js) and [chessboard.js](https://github.com/oakmac/chessboardjs) will be used for the LearnChess analysis board.
+   In the near future, it is likely that [chess.js](https://github.com/jhlywa/chess.js) and [chessboard.js](https://github.com/oakmac/chessboardjs) will be used for the [LearnChess analysis board](https://github.com/seanysean/learnchess/issues/104).
