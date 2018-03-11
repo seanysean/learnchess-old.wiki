@@ -1,5 +1,5 @@
-**[Do not edit this line]** About LearnChess. Edit this page (https://learnchess.neocities.org/about.html) here!<br>
-**[Edit below this line]**
+<!--Do not edit this line--> About LearnChess. Edit this page (https://learnchess.neocities.org/about.html) here!  
+<!--You can edit below here-->
 
 # History
   [LearnChess](https://learnchess.neocities.org/) was created by [Sean B (chesswithsean)](https://chesswithsean.neocities.org) in 2015. Since then, [four other people](https://learnchess.neocities.org/thanks.html) joined the project, although one did eventually leave the [chess.com LearnChess group](https://www.chess.com/club/learnchess-contributors), and so no longer actively contributes to LearnChess.
